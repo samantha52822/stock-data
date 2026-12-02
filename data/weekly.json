@@ -1,8 +1,8 @@
 {
   "errors": [],
-  "expected_tw_close_date": "2026-12-01",
+  "expected_tw_close_date": "2026-12-02",
   "expected_us_close_date": "2026-12-01",
-  "generated_at_taipei": "2026-12-02 06:44:07",
+  "generated_at_taipei": "2026-12-03 00:49:00",
   "items": {
     "0050": {
       "drawdown_from_high_pct": -9.89,
@@ -13,11 +13,11 @@
       "history_start": "2026-10-27",
       "latest_close": 97.9,
       "latest_date": "2026-12-01",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 92.4,
       "prev_week_date": "2026-11-27",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 5.95
     },
     "00631L": {
@@ -29,11 +29,11 @@
       "history_start": "2026-10-27",
       "latest_close": 28.34,
       "latest_date": "2026-12-01",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 25.4,
       "prev_week_date": "2026-11-27",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 11.57
     },
     "00981A": {
@@ -45,28 +45,28 @@
       "history_start": "2026-10-27",
       "latest_close": 23.48,
       "latest_date": "2026-12-01",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 21.58,
       "prev_week_date": "2026-11-27",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 8.8
     },
     "1815": {
-      "drawdown_from_high_pct": -13.54,
+      "drawdown_from_high_pct": -16.32,
       "high_3m": 144.0,
       "high_3m_complete": false,
       "high_3m_date": "2026-10-28",
-      "history_days": 26,
+      "history_days": 27,
       "history_start": "2026-10-27",
-      "latest_close": 124.5,
-      "latest_date": "2026-12-01",
+      "latest_close": 120.5,
+      "latest_date": "2026-12-02",
       "latest_is_expected": true,
       "market": "TW",
       "prev_week_close": 103.5,
       "prev_week_date": "2026-11-27",
       "status": "ok",
-      "week_change_pct": 20.29
+      "week_change_pct": 16.43
     },
     "2330": {
       "drawdown_from_high_pct": -5.98,
@@ -77,11 +77,11 @@
       "history_start": "2026-10-27",
       "latest_close": 2280.0,
       "latest_date": "2026-12-01",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 2180.0,
       "prev_week_date": "2026-11-27",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 4.59
     },
     "2441": {
@@ -93,28 +93,28 @@
       "history_start": "2026-10-27",
       "latest_close": 102.0,
       "latest_date": "2026-12-01",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 97.0,
       "prev_week_date": "2026-11-27",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 5.15
     },
     "3081": {
-      "drawdown_from_high_pct": -34.88,
+      "drawdown_from_high_pct": -35.47,
       "high_3m": 2580.0,
       "high_3m_complete": false,
       "high_3m_date": "2026-10-28",
-      "history_days": 26,
+      "history_days": 27,
       "history_start": "2026-10-27",
-      "latest_close": 1680.0,
-      "latest_date": "2026-12-01",
+      "latest_close": 1665.0,
+      "latest_date": "2026-12-02",
       "latest_is_expected": true,
       "market": "TW",
       "prev_week_close": 1395.0,
       "prev_week_date": "2026-11-27",
       "status": "ok",
-      "week_change_pct": 20.43
+      "week_change_pct": 19.35
     },
     "4989": {
       "drawdown_from_high_pct": -26.05,
@@ -125,11 +125,11 @@
       "history_start": "2026-10-27",
       "latest_close": 49.25,
       "latest_date": "2026-12-01",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 43.15,
       "prev_week_date": "2026-11-27",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 14.14
     },
     "6415": {
@@ -141,11 +141,11 @@
       "history_start": "2026-10-27",
       "latest_close": 355.0,
       "latest_date": "2026-12-01",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 324.0,
       "prev_week_date": "2026-11-27",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 9.57
     },
     "ARM": {
@@ -445,41 +445,48 @@
           "foreign": 17.61,
           "total": 265.44,
           "trust": 245.84
+        },
+        "2026-12-02": {
+          "dealer": -56.95,
+          "foreign": -2.67,
+          "total": -10.48,
+          "trust": 49.14
         }
       },
       "week_total_100m": {
-        "dealer": 71.93,
-        "foreign": 360.16,
-        "total": 802.29,
-        "trust": 370.21
+        "dealer": 14.98,
+        "foreign": 357.49,
+        "total": 791.81,
+        "trust": 419.35
       }
     },
     "note": "加權指數與成交金額來自證交所 FMTQIK；三大法人來自 BFI82U，單位億元（正＝買超）。",
     "taiex": {
-      "drawdown_from_high_pct": -16.62,
+      "drawdown_from_high_pct": -17.2,
       "high_3m": 49822.55,
       "high_3m_complete": false,
       "high_3m_date": "2026-10-06",
-      "history_days": 61,
+      "history_days": 62,
       "history_start": "2026-09-01",
-      "latest_close": 41540.04,
-      "latest_date": "2026-12-01",
+      "latest_close": 41252.01,
+      "latest_date": "2026-12-02",
       "latest_is_expected": true,
       "prev_week_close": 39308.08,
       "prev_week_date": "2026-11-27",
       "status": "ok",
-      "week_change_pct": 5.68
+      "week_change_pct": 4.95
     },
     "trade_value": {
-      "avg_change_pct": 20.9,
+      "avg_change_pct": 20.08,
       "prev_week_avg_100m": 8632.1,
       "prev_week_total_100m": 43160.6,
-      "this_week_avg_100m": 10436.3,
+      "this_week_avg_100m": 10365.7,
       "this_week_days": [
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "this_week_total_100m": 20872.7
+      "this_week_total_100m": 31097.2
     }
   }
 }
