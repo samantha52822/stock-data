@@ -3,7 +3,7 @@
   "errors": [],
   "expected_tw_close_date": "2026-12-03",
   "expected_us_close_date": "2026-12-02",
-  "generated_at_taipei": "2026-12-04 05:08:33",
+  "generated_at_taipei": "2026-12-04 05:12:37",
   "items": {
     "0050": {
       "change": -0.6,
@@ -195,9 +195,9 @@
       "status": "stale"
     },
     "SPY": {
-      "change": 0.41,
-      "change_pct": 0.06,
-      "close": 739.27,
+      "change": 0.32,
+      "change_pct": 0.04,
+      "close": 739.18,
       "data_date": "2026-12-03",
       "market": "US",
       "prev_close": 738.86,
@@ -228,9 +228,9 @@
       "status": "stale"
     },
     "XLE": {
-      "change": -0.82,
-      "change_pct": -1.29,
-      "close": 62.82,
+      "change": -0.81,
+      "change_pct": -1.27,
+      "close": 62.83,
       "data_date": "2026-12-03",
       "market": "US",
       "prev_close": 63.64,
