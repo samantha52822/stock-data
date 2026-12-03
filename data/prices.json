@@ -2,8 +2,8 @@
   "all_ok": false,
   "errors": [],
   "expected_tw_close_date": "2026-12-03",
-  "expected_us_close_date": "2026-12-02",
-  "generated_at_taipei": "2026-12-04 05:12:37",
+  "expected_us_close_date": "2026-12-03",
+  "generated_at_taipei": "2026-12-04 05:26:20",
   "items": {
     "0050": {
       "change": -0.6,
@@ -104,7 +104,7 @@
       "prev_close": 173.82,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "GLD": {
       "change": 7.41,
@@ -115,7 +115,7 @@
       "prev_close": 335.41,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "MRVL": {
       "change": 7.53,
@@ -126,7 +126,7 @@
       "prev_close": 153.92,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "MU": {
       "change": 41.59,
@@ -137,7 +137,7 @@
       "prev_close": 719.51,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "NOK": {
       "change": 0.26,
@@ -148,18 +148,18 @@
       "prev_close": 7.98,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "NVDA": {
-      "change": -1.23,
-      "change_pct": -0.81,
-      "close": 150.49,
+      "change": -1.15,
+      "change_pct": -0.76,
+      "close": 150.57,
       "data_date": "2026-12-03",
       "market": "US",
       "prev_close": 151.72,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "QQQ": {
       "change": 5.9,
@@ -170,7 +170,7 @@
       "prev_close": 666.26,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "SMH": {
       "change": 13.75,
@@ -181,7 +181,7 @@
       "prev_close": 455.42,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "SPCX": {
       "change": -1.13,
@@ -192,7 +192,7 @@
       "prev_close": 139.87,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "SPY": {
       "change": 0.32,
@@ -203,7 +203,7 @@
       "prev_close": 738.86,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "TLT": {
       "change": 0.07,
@@ -214,7 +214,7 @@
       "prev_close": 79.8,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "TSM": {
       "change": 5.44,
@@ -225,7 +225,7 @@
       "prev_close": 370.61,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "XLE": {
       "change": -0.81,
@@ -236,7 +236,7 @@
       "prev_close": 63.64,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "XLF": {
       "change": -0.61,
@@ -247,7 +247,7 @@
       "prev_close": 57.21,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "XLK": {
       "change": 3.02,
@@ -258,7 +258,7 @@
       "prev_close": 164.07,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "XLP": {
       "change": 0.03,
@@ -269,7 +269,7 @@
       "prev_close": 91.67,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     },
     "XLU": {
       "change": 0.15,
@@ -280,7 +280,7 @@
       "prev_close": 44.5,
       "quote_time_ny": "2026-12-03 16:00:00",
       "source": "Finnhub quote",
-      "status": "stale"
+      "status": "ok"
     }
   },
   "not_ok_symbols": [
@@ -290,24 +290,7 @@
     "2330",
     "2441",
     "4989",
-    "6415",
-    "ARM",
-    "GLD",
-    "MRVL",
-    "MU",
-    "NOK",
-    "NVDA",
-    "QQQ",
-    "SMH",
-    "SPCX",
-    "SPY",
-    "TLT",
-    "TSM",
-    "XLE",
-    "XLF",
-    "XLK",
-    "XLP",
-    "XLU"
+    "6415"
   ],
   "note": "status=ok 才可當收盤價使用；其他狀態一律視為缺漏。未判斷國定假日，休市日會顯示 stale。"
 }
