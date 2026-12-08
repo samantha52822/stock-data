@@ -1,10 +1,8 @@
 {
-  "errors": [
-    "TWSE BFI82U 2026-12-08: fund/BFI82U {'type': 'day', 'dayDate': '20261208', 'response': 'json'}: 很抱歉，沒有符合條件的資料!"
-  ],
+  "errors": [],
   "expected_tw_close_date": "2026-12-08",
   "expected_us_close_date": "2026-12-07",
-  "generated_at_taipei": "2026-12-08 15:07:28",
+  "generated_at_taipei": "2026-12-08 15:14:59",
   "items": {
     "0050": {
       "drawdown_from_high_pct": -15.65,
@@ -434,7 +432,7 @@
   "note": "週漲跌＝最新收盤對上週最後一個交易日收盤。latest_is_expected=false 代表最新收盤不是預期日期，不可當本週收盤。high_3m 取最近 63 個交易日；high_3m_complete=false 代表歷史資料不足 63 天，高點需另行網頁核對。status=ok 才可直接使用。",
   "tw_market": {
     "institutional": {
-      "complete": false,
+      "complete": true,
       "daily_100m": {
         "2026-12-07": {
           "dealer": -32.46,
@@ -443,15 +441,17 @@
           "trust": -67.25
         },
         "2026-12-08": {
-          "note": "fund/BFI82U {'type': 'day', 'dayDate': '20261208', 'response': 'json'}: 很抱歉，沒有符合條件的資料!",
-          "status": "error"
+          "dealer": 18.16,
+          "foreign": -249.46,
+          "total": -281.84,
+          "trust": -50.54
         }
       },
       "week_total_100m": {
-        "dealer": -32.46,
-        "foreign": -107.07,
-        "total": -206.77,
-        "trust": -67.25
+        "dealer": -14.3,
+        "foreign": -356.53,
+        "total": -488.61,
+        "trust": -117.79
       }
     },
     "note": "加權指數與成交金額來自證交所 FMTQIK；三大法人來自 BFI82U，單位億元（正＝買超）。",
