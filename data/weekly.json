@@ -1,8 +1,10 @@
 {
-  "errors": [],
-  "expected_tw_close_date": "2026-12-07",
+  "errors": [
+    "TWSE BFI82U 2026-12-08: fund/BFI82U {'type': 'day', 'dayDate': '20261208', 'response': 'json'}: 很抱歉，沒有符合條件的資料!"
+  ],
+  "expected_tw_close_date": "2026-12-08",
   "expected_us_close_date": "2026-12-07",
-  "generated_at_taipei": "2026-12-08 06:43:39",
+  "generated_at_taipei": "2026-12-08 15:07:28",
   "items": {
     "0050": {
       "drawdown_from_high_pct": -15.65,
@@ -13,11 +15,11 @@
       "history_start": "2026-10-27",
       "latest_close": 91.65,
       "latest_date": "2026-12-07",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 96.4,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -4.93
     },
     "00631L": {
@@ -29,11 +31,11 @@
       "history_start": "2026-10-27",
       "latest_close": 24.7,
       "latest_date": "2026-12-07",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 27.38,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -9.79
     },
     "00981A": {
@@ -45,28 +47,28 @@
       "history_start": "2026-10-27",
       "latest_close": 21.3,
       "latest_date": "2026-12-07",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 23.13,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -7.91
     },
     "1815": {
-      "drawdown_from_high_pct": -21.53,
+      "drawdown_from_high_pct": -21.18,
       "high_3m": 144.0,
       "high_3m_complete": false,
       "high_3m_date": "2026-10-28",
-      "history_days": 30,
+      "history_days": 31,
       "history_start": "2026-10-27",
-      "latest_close": 113.0,
-      "latest_date": "2026-12-07",
+      "latest_close": 113.5,
+      "latest_date": "2026-12-08",
       "latest_is_expected": true,
       "market": "TW",
       "prev_week_close": 125.5,
       "prev_week_date": "2026-12-04",
       "status": "ok",
-      "week_change_pct": -9.96
+      "week_change_pct": -9.56
     },
     "2330": {
       "drawdown_from_high_pct": -11.75,
@@ -77,11 +79,11 @@
       "history_start": "2026-10-27",
       "latest_close": 2140.0,
       "latest_date": "2026-12-07",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 2260.0,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -5.31
     },
     "2441": {
@@ -93,28 +95,28 @@
       "history_start": "2026-10-27",
       "latest_close": 92.0,
       "latest_date": "2026-12-07",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 100.0,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -8.0
     },
     "3081": {
-      "drawdown_from_high_pct": -41.67,
+      "drawdown_from_high_pct": -35.85,
       "high_3m": 2580.0,
       "high_3m_complete": false,
       "high_3m_date": "2026-10-28",
-      "history_days": 30,
+      "history_days": 31,
       "history_start": "2026-10-27",
-      "latest_close": 1505.0,
-      "latest_date": "2026-12-07",
+      "latest_close": 1655.0,
+      "latest_date": "2026-12-08",
       "latest_is_expected": true,
       "market": "TW",
       "prev_week_close": 1670.0,
       "prev_week_date": "2026-12-04",
       "status": "ok",
-      "week_change_pct": -9.88
+      "week_change_pct": -0.9
     },
     "4989": {
       "drawdown_from_high_pct": -34.01,
@@ -125,11 +127,11 @@
       "history_start": "2026-10-27",
       "latest_close": 43.95,
       "latest_date": "2026-12-07",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 48.3,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -9.01
     },
     "6415": {
@@ -141,11 +143,11 @@
       "history_start": "2026-10-27",
       "latest_close": 310.5,
       "latest_date": "2026-12-07",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 337.0,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -7.86
     },
     "ARM": {
@@ -432,13 +434,17 @@
   "note": "週漲跌＝最新收盤對上週最後一個交易日收盤。latest_is_expected=false 代表最新收盤不是預期日期，不可當本週收盤。high_3m 取最近 63 個交易日；high_3m_complete=false 代表歷史資料不足 63 天，高點需另行網頁核對。status=ok 才可直接使用。",
   "tw_market": {
     "institutional": {
-      "complete": true,
+      "complete": false,
       "daily_100m": {
         "2026-12-07": {
           "dealer": -32.46,
           "foreign": -107.07,
           "total": -206.77,
           "trust": -67.25
+        },
+        "2026-12-08": {
+          "note": "fund/BFI82U {'type': 'day', 'dayDate': '20261208', 'response': 'json'}: 很抱歉，沒有符合條件的資料!",
+          "status": "error"
         }
       },
       "week_total_100m": {
@@ -450,29 +456,30 @@
     },
     "note": "加權指數與成交金額來自證交所 FMTQIK；三大法人來自 BFI82U，單位億元（正＝買超）。",
     "taiex": {
-      "drawdown_from_high_pct": -21.95,
+      "drawdown_from_high_pct": -21.77,
       "high_3m": 49822.55,
       "high_3m_complete": true,
       "high_3m_date": "2026-10-06",
       "history_days": 63,
-      "history_start": "2026-09-03",
-      "latest_close": 38886.28,
-      "latest_date": "2026-12-07",
+      "history_start": "2026-09-04",
+      "latest_close": 38976.81,
+      "latest_date": "2026-12-08",
       "latest_is_expected": true,
       "prev_week_close": 40963.46,
       "prev_week_date": "2026-12-04",
       "status": "ok",
-      "week_change_pct": -5.07
+      "week_change_pct": -4.85
     },
     "trade_value": {
-      "avg_change_pct": -27.62,
+      "avg_change_pct": -31.12,
       "prev_week_avg_100m": 9553.0,
       "prev_week_total_100m": 47765.0,
-      "this_week_avg_100m": 6914.1,
+      "this_week_avg_100m": 6580.0,
       "this_week_days": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "this_week_total_100m": 6914.1
+      "this_week_total_100m": 13160.0
     }
   }
 }
