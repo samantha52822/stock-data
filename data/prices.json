@@ -3,7 +3,7 @@
   "errors": [],
   "expected_tw_close_date": "2026-12-09",
   "expected_us_close_date": "2026-12-08",
-  "generated_at_taipei": "2026-12-09 14:46:37",
+  "generated_at_taipei": "2026-12-09 15:05:24",
   "items": {
     "0050": {
       "change": -0.35,
@@ -36,14 +36,14 @@
       "status": "stale"
     },
     "1815": {
-      "change": 0.5,
-      "close": 113.5,
-      "data_date": "2026-12-08",
+      "change": -3.5,
+      "close": 110.0,
+      "data_date": "2026-12-09",
       "market": "TW",
       "name": "富喬",
-      "prev_close": 113.0,
+      "prev_close": 113.5,
       "source": "TPEx daily_close_quotes",
-      "status": "stale"
+      "status": "ok"
     },
     "2330": {
       "change": -10.0,
@@ -66,14 +66,14 @@
       "status": "stale"
     },
     "3081": {
-      "change": 150.0,
-      "close": 1655.0,
-      "data_date": "2026-12-08",
+      "change": 40.0,
+      "close": 1695.0,
+      "data_date": "2026-12-09",
       "market": "TW",
       "name": "聯亞",
-      "prev_close": 1505.0,
+      "prev_close": 1655.0,
       "source": "TPEx daily_close_quotes",
-      "status": "stale"
+      "status": "ok"
     },
     "4989": {
       "change": 1.5,
@@ -287,10 +287,8 @@
     "0050",
     "00631L",
     "00981A",
-    "1815",
     "2330",
     "2441",
-    "3081",
     "4989",
     "6415"
   ],
