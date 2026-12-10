@@ -127,6 +127,7 @@ date,symbol,market,close,source
 2026-12-07,1815,TW,113.0,TPEx daily_close_quotes
 2026-12-08,1815,TW,113.5,TPEx daily_close_quotes
 2026-12-09,1815,TW,110.0,TPEx daily_close_quotes
+2026-12-10,1815,TW,113.0,TPEx daily_close_quotes
 2026-10-27,2330,TW,2400.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-28,2330,TW,2425.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-29,2330,TW,2415.0,TWSE OpenAPI STOCK_DAY_ALL
@@ -223,6 +224,7 @@ date,symbol,market,close,source
 2026-12-07,3081,TW,1505.0,TPEx daily_close_quotes
 2026-12-08,3081,TW,1655.0,TPEx daily_close_quotes
 2026-12-09,3081,TW,1695.0,TPEx daily_close_quotes
+2026-12-10,3081,TW,1690.0,TPEx daily_close_quotes
 2026-10-27,4989,TW,65.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-28,4989,TW,66.6,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-29,4989,TW,64.0,TWSE OpenAPI STOCK_DAY_ALL
