@@ -2,7 +2,7 @@
   "errors": [],
   "expected_tw_close_date": "2026-12-11",
   "expected_us_close_date": "2026-12-10",
-  "generated_at_taipei": "2026-12-11 19:45:40",
+  "generated_at_taipei": "2026-12-11 19:58:40",
   "items": {
     "0050": {
       "drawdown_from_high_pct": -16.15,
@@ -461,15 +461,15 @@
         "2026-12-11": {
           "dealer": -108.5,
           "foreign": -501.88,
-          "total": -707.9,
-          "trust": -97.52
+          "total": -707.54,
+          "trust": -97.16
         }
       },
       "week_total_100m": {
         "dealer": -144.95,
         "foreign": -1298.7,
-        "total": -1619.31,
-        "trust": -175.68
+        "total": -1618.95,
+        "trust": -175.32
       }
     },
     "note": "加權指數與成交金額來自證交所 FMTQIK；三大法人來自 BFI82U，單位億元（正＝買超）。",
