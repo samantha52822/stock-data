@@ -32,6 +32,7 @@ date,symbol,market,close,source
 2026-12-08,0050,TW,91.3,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-09,0050,TW,90.45,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-10,0050,TW,91.1,TWSE OpenAPI STOCK_DAY_ALL
+2026-12-11,0050,TW,86.15,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-27,00631L,TW,35.6,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-28,00631L,TW,36.88,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-29,00631L,TW,35.89,TWSE OpenAPI STOCK_DAY_ALL
@@ -65,6 +66,7 @@ date,symbol,market,close,source
 2026-12-08,00631L,TW,24.68,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-09,00631L,TW,24.15,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-10,00631L,TW,24.57,TWSE OpenAPI STOCK_DAY_ALL
+2026-12-11,00631L,TW,21.6,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-27,00981A,TW,27.4,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-28,00981A,TW,28.65,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-29,00981A,TW,27.81,TWSE OpenAPI STOCK_DAY_ALL
@@ -98,6 +100,7 @@ date,symbol,market,close,source
 2026-12-08,00981A,TW,21.42,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-09,00981A,TW,21.06,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-10,00981A,TW,21.58,TWSE OpenAPI STOCK_DAY_ALL
+2026-12-11,00981A,TW,19.65,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-27,1815,TW,131.0,TPEx daily_close_quotes
 2026-10-28,1815,TW,144.0,TPEx daily_close_quotes
 2026-10-29,1815,TW,137.0,TPEx daily_close_quotes
@@ -165,6 +168,7 @@ date,symbol,market,close,source
 2026-12-08,2330,TW,2130.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-09,2330,TW,2120.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-10,2330,TW,2110.0,TWSE OpenAPI STOCK_DAY_ALL
+2026-12-11,2330,TW,2010.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-27,2441,TW,112.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-28,2441,TW,115.5,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-29,2441,TW,112.5,TWSE OpenAPI STOCK_DAY_ALL
@@ -198,6 +202,7 @@ date,symbol,market,close,source
 2026-12-08,2441,TW,95.5,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-09,2441,TW,94.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-10,2441,TW,96.5,TWSE OpenAPI STOCK_DAY_ALL
+2026-12-11,2441,TW,91.5,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-27,3081,TW,2500.0,TPEx daily_close_quotes
 2026-10-28,3081,TW,2580.0,TPEx daily_close_quotes
 2026-10-29,3081,TW,2575.0,TPEx daily_close_quotes
@@ -265,6 +270,7 @@ date,symbol,market,close,source
 2026-12-08,4989,TW,45.45,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-09,4989,TW,44.6,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-10,4989,TW,44.65,TWSE OpenAPI STOCK_DAY_ALL
+2026-12-11,4989,TW,40.2,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-27,6415,TW,478.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-28,6415,TW,525.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-29,6415,TW,524.0,TWSE OpenAPI STOCK_DAY_ALL
@@ -298,6 +304,7 @@ date,symbol,market,close,source
 2026-12-08,6415,TW,312.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-09,6415,TW,306.5,TWSE OpenAPI STOCK_DAY_ALL
 2026-12-10,6415,TW,315.5,TWSE OpenAPI STOCK_DAY_ALL
+2026-12-11,6415,TW,297.0,TWSE OpenAPI STOCK_DAY_ALL
 2026-10-27,ARM,US,226.6,Finnhub quote
 2026-10-28,ARM,US,235.9,Finnhub quote
 2026-10-29,ARM,US,228.77,Finnhub quote
@@ -330,6 +337,7 @@ date,symbol,market,close,source
 2026-12-08,ARM,US,153.43,Finnhub quote
 2026-12-09,ARM,US,161.14,Finnhub quote
 2026-12-10,ARM,US,152.12,Finnhub quote
+2026-12-11,ARM,US,156.95,Finnhub quote
 2026-11-18,GLD,US,341.19,Finnhub quote
 2026-11-19,GLD,US,335.18,Finnhub quote
 2026-11-20,GLD,US,322.87,Finnhub quote
@@ -346,6 +354,7 @@ date,symbol,market,close,source
 2026-12-08,GLD,US,344.61,Finnhub quote
 2026-12-09,GLD,US,352.71,Finnhub quote
 2026-12-10,GLD,US,338.14,Finnhub quote
+2026-12-11,GLD,US,340.79,Finnhub quote
 2026-10-27,MRVL,US,243.57,Finnhub quote
 2026-10-28,MRVL,US,251.65,Finnhub quote
 2026-10-29,MRVL,US,218.34,Finnhub quote
@@ -378,6 +387,7 @@ date,symbol,market,close,source
 2026-12-08,MRVL,US,146.79,Finnhub quote
 2026-12-09,MRVL,US,153.88,Finnhub quote
 2026-12-10,MRVL,US,145.17,Finnhub quote
+2026-12-11,MRVL,US,148.86,Finnhub quote
 2026-10-27,MU,US,928.76,Finnhub quote
 2026-10-28,MU,US,983.23,Finnhub quote
 2026-10-29,MU,US,934.27,Finnhub quote
@@ -410,6 +420,7 @@ date,symbol,market,close,source
 2026-12-08,MU,US,665.15,Finnhub quote
 2026-12-09,MU,US,739.08,Finnhub quote
 2026-12-10,MU,US,709.77,Finnhub quote
+2026-12-11,MU,US,756.75,Finnhub quote
 2026-10-27,NOK,US,8.89,Finnhub quote
 2026-10-28,NOK,US,9.22,Finnhub quote
 2026-10-29,NOK,US,9.31,Finnhub quote
@@ -442,6 +453,7 @@ date,symbol,market,close,source
 2026-12-08,NOK,US,7.84,Finnhub quote
 2026-12-09,NOK,US,7.99,Finnhub quote
 2026-12-10,NOK,US,7.54,Finnhub quote
+2026-12-11,NOK,US,7.47,Finnhub quote
 2026-10-27,NVDA,US,217.94,Finnhub quote
 2026-10-28,NVDA,US,215.38,Finnhub quote
 2026-10-29,NVDA,US,213.66,Finnhub quote
@@ -474,6 +486,7 @@ date,symbol,market,close,source
 2026-12-08,NVDA,US,129.86,Finnhub quote
 2026-12-09,NVDA,US,132.82,Finnhub quote
 2026-12-10,NVDA,US,125.57,Finnhub quote
+2026-12-11,NVDA,US,127.53,Finnhub quote
 2026-10-27,QQQ,US,721.25,Finnhub quote
 2026-10-28,QQQ,US,725.61,Finnhub quote
 2026-10-29,QQQ,US,715.34,Finnhub quote
@@ -506,6 +519,7 @@ date,symbol,market,close,source
 2026-12-08,QQQ,US,649.73,Finnhub quote
 2026-12-09,QQQ,US,653.69,Finnhub quote
 2026-12-10,QQQ,US,632.6,Finnhub quote
+2026-12-11,QQQ,US,640.57,Finnhub quote
 2026-11-18,SMH,US,459.54,Finnhub quote
 2026-11-19,SMH,US,447.48,Finnhub quote
 2026-11-20,SMH,US,400.06,Finnhub quote
@@ -522,6 +536,7 @@ date,symbol,market,close,source
 2026-12-08,SMH,US,422.91,Finnhub quote
 2026-12-09,SMH,US,435.76,Finnhub quote
 2026-12-10,SMH,US,413.49,Finnhub quote
+2026-12-11,SMH,US,427.03,Finnhub quote
 2026-10-27,SPCX,US,148.58,Finnhub quote
 2026-10-28,SPCX,US,145.23,Finnhub quote
 2026-10-29,SPCX,US,143.89,Finnhub quote
@@ -554,6 +569,7 @@ date,symbol,market,close,source
 2026-12-08,SPCX,US,135.125,Finnhub quote
 2026-12-09,SPCX,US,137.98,Finnhub quote
 2026-12-10,SPCX,US,139.22,Finnhub quote
+2026-12-11,SPCX,US,144.76,Finnhub quote
 2026-10-27,SPY,US,769.66,Finnhub quote
 2026-10-28,SPY,US,772.31,Finnhub quote
 2026-10-29,SPY,US,769.36,Finnhub quote
@@ -586,6 +602,7 @@ date,symbol,market,close,source
 2026-12-08,SPY,US,724.36,Finnhub quote
 2026-12-09,SPY,US,724.75,Finnhub quote
 2026-12-10,SPY,US,703.5,Finnhub quote
+2026-12-11,SPY,US,705.29,Finnhub quote
 2026-11-18,TLT,US,80.22,Finnhub quote
 2026-11-19,TLT,US,80.35,Finnhub quote
 2026-11-20,TLT,US,81.45,Finnhub quote
@@ -602,6 +619,7 @@ date,symbol,market,close,source
 2026-12-08,TLT,US,80.38,Finnhub quote
 2026-12-09,TLT,US,81.07,Finnhub quote
 2026-12-10,TLT,US,81.55,Finnhub quote
+2026-12-11,TLT,US,81.78,Finnhub quote
 2026-10-27,TSM,US,436.87,Finnhub quote
 2026-10-28,TSM,US,439.51,Finnhub quote
 2026-10-29,TSM,US,431.81,Finnhub quote
@@ -634,6 +652,7 @@ date,symbol,market,close,source
 2026-12-08,TSM,US,337.64,Finnhub quote
 2026-12-09,TSM,US,341.43,Finnhub quote
 2026-12-10,TSM,US,324.26,Finnhub quote
+2026-12-11,TSM,US,330.97,Finnhub quote
 2026-11-18,XLE,US,61.29,Finnhub quote
 2026-11-19,XLE,US,60.89,Finnhub quote
 2026-11-20,XLE,US,60.51,Finnhub quote
@@ -650,6 +669,7 @@ date,symbol,market,close,source
 2026-12-08,XLE,US,62.66,Finnhub quote
 2026-12-09,XLE,US,62.82,Finnhub quote
 2026-12-10,XLE,US,61.79,Finnhub quote
+2026-12-11,XLE,US,58.82,Finnhub quote
 2026-11-18,XLF,US,56.42,Finnhub quote
 2026-11-19,XLF,US,55.58,Finnhub quote
 2026-11-20,XLF,US,54.57,Finnhub quote
@@ -666,6 +686,7 @@ date,symbol,market,close,source
 2026-12-08,XLF,US,56.37,Finnhub quote
 2026-12-09,XLF,US,56.2,Finnhub quote
 2026-12-10,XLF,US,54.67,Finnhub quote
+2026-12-11,XLF,US,54.31,Finnhub quote
 2026-11-18,XLK,US,163.81,Finnhub quote
 2026-11-19,XLK,US,160.69,Finnhub quote
 2026-11-20,XLK,US,149.01,Finnhub quote
@@ -682,6 +703,7 @@ date,symbol,market,close,source
 2026-12-08,XLK,US,159.55,Finnhub quote
 2026-12-09,XLK,US,160.87,Finnhub quote
 2026-12-10,XLK,US,154.2,Finnhub quote
+2026-12-11,XLK,US,156.07,Finnhub quote
 2026-11-18,XLP,US,91.18,Finnhub quote
 2026-11-19,XLP,US,89.86,Finnhub quote
 2026-11-20,XLP,US,90.46,Finnhub quote
@@ -698,6 +720,7 @@ date,symbol,market,close,source
 2026-12-08,XLP,US,91.98,Finnhub quote
 2026-12-09,XLP,US,91.39,Finnhub quote
 2026-12-10,XLP,US,89.91,Finnhub quote
+2026-12-11,XLP,US,89.28,Finnhub quote
 2026-11-18,XLU,US,43.55,Finnhub quote
 2026-11-19,XLU,US,43.01,Finnhub quote
 2026-11-20,XLU,US,42.69,Finnhub quote
@@ -714,3 +737,4 @@ date,symbol,market,close,source
 2026-12-08,XLU,US,43.72,Finnhub quote
 2026-12-09,XLU,US,43.72,Finnhub quote
 2026-12-10,XLU,US,42.88,Finnhub quote
+2026-12-11,XLU,US,41.81,Finnhub quote
