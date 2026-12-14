@@ -1,56 +1,99 @@
 {
   "all_ok": false,
-  "errors": [
-    "TPEx: GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out"
-  ],
+  "errors": [],
   "expected_tw_close_date": "2026-12-14",
   "expected_us_close_date": "2026-12-11",
-  "generated_at_taipei": "2026-12-14 18:00:00",
+  "generated_at_taipei": "2026-12-14 18:11:40",
   "items": {
     "0050": {
+      "change": -4.95,
+      "close": 86.15,
+      "data_date": "2026-12-11",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "元大台灣50",
+      "prev_close": 91.1,
+      "source": "TWSE OpenAPI STOCK_DAY_ALL",
+      "status": "stale"
     },
     "00631L": {
+      "change": -2.97,
+      "close": 21.6,
+      "data_date": "2026-12-11",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "元大台灣50正2",
+      "prev_close": 24.57,
+      "source": "TWSE OpenAPI STOCK_DAY_ALL",
+      "status": "stale"
     },
     "00981A": {
+      "change": -1.93,
+      "close": 19.65,
+      "data_date": "2026-12-11",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "主動統一台股增長",
+      "prev_close": 21.58,
+      "source": "TWSE OpenAPI STOCK_DAY_ALL",
+      "status": "stale"
     },
     "1815": {
+      "change": -4.9,
+      "close": 99.1,
+      "data_date": "2026-12-14",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "富喬",
+      "prev_close": 104.0,
+      "source": "TPEx daily_close_quotes",
+      "status": "ok"
     },
     "2330": {
+      "change": -100.0,
+      "close": 2010.0,
+      "data_date": "2026-12-11",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "台積電",
+      "prev_close": 2110.0,
+      "source": "TWSE OpenAPI STOCK_DAY_ALL",
+      "status": "stale"
     },
     "2441": {
+      "change": -5.0,
+      "close": 91.5,
+      "data_date": "2026-12-11",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "超豐",
+      "prev_close": 96.5,
+      "source": "TWSE OpenAPI STOCK_DAY_ALL",
+      "status": "stale"
     },
     "3081": {
+      "change": -105.0,
+      "close": 1420.0,
+      "data_date": "2026-12-14",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "聯亞",
+      "prev_close": 1525.0,
+      "source": "TPEx daily_close_quotes",
+      "status": "ok"
     },
     "4989": {
+      "change": -4.45,
+      "close": 40.2,
+      "data_date": "2026-12-11",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "榮科",
+      "prev_close": 44.65,
+      "source": "TWSE OpenAPI STOCK_DAY_ALL",
+      "status": "stale"
     },
     "6415": {
+      "change": -18.5,
+      "close": 297.0,
+      "data_date": "2026-12-11",
       "market": "TW",
-      "note": "GET failed: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php -> The read operation timed out",
-      "status": "error"
+      "name": "矽力*-KY",
+      "prev_close": 315.5,
+      "source": "TWSE OpenAPI STOCK_DAY_ALL",
+      "status": "stale"
     },
     "ARM": {
       "change": 4.83,
@@ -244,10 +287,8 @@
     "0050",
     "00631L",
     "00981A",
-    "1815",
     "2330",
     "2441",
-    "3081",
     "4989",
     "6415"
   ],
