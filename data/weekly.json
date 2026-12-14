@@ -1,8 +1,8 @@
 {
   "errors": [],
-  "expected_tw_close_date": "2026-12-11",
+  "expected_tw_close_date": "2026-12-14",
   "expected_us_close_date": "2026-12-11",
-  "generated_at_taipei": "2026-12-14 06:43:43",
+  "generated_at_taipei": "2026-12-14 17:31:22",
   "items": {
     "0050": {
       "drawdown_from_high_pct": -20.71,
@@ -13,11 +13,11 @@
       "history_start": "2026-10-27",
       "latest_close": 86.15,
       "latest_date": "2026-12-11",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 96.4,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -10.63
     },
     "00631L": {
@@ -29,11 +29,11 @@
       "history_start": "2026-10-27",
       "latest_close": 21.6,
       "latest_date": "2026-12-11",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 27.38,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -21.11
     },
     "00981A": {
@@ -45,28 +45,28 @@
       "history_start": "2026-10-27",
       "latest_close": 19.65,
       "latest_date": "2026-12-11",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 23.13,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -15.05
     },
     "1815": {
-      "drawdown_from_high_pct": -27.78,
+      "drawdown_from_high_pct": -31.18,
       "high_3m": 144.0,
       "high_3m_complete": false,
       "high_3m_date": "2026-10-28",
-      "history_days": 34,
+      "history_days": 35,
       "history_start": "2026-10-27",
-      "latest_close": 104.0,
-      "latest_date": "2026-12-11",
+      "latest_close": 99.1,
+      "latest_date": "2026-12-14",
       "latest_is_expected": true,
       "market": "TW",
-      "prev_week_close": 125.5,
-      "prev_week_date": "2026-12-04",
+      "prev_week_close": 104.0,
+      "prev_week_date": "2026-12-11",
       "status": "ok",
-      "week_change_pct": -17.13
+      "week_change_pct": -4.71
     },
     "2330": {
       "drawdown_from_high_pct": -17.11,
@@ -77,11 +77,11 @@
       "history_start": "2026-10-27",
       "latest_close": 2010.0,
       "latest_date": "2026-12-11",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 2260.0,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -11.06
     },
     "2441": {
@@ -93,28 +93,28 @@
       "history_start": "2026-10-27",
       "latest_close": 91.5,
       "latest_date": "2026-12-11",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 100.0,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -8.5
     },
     "3081": {
-      "drawdown_from_high_pct": -40.89,
+      "drawdown_from_high_pct": -44.96,
       "high_3m": 2580.0,
       "high_3m_complete": false,
       "high_3m_date": "2026-10-28",
-      "history_days": 34,
+      "history_days": 35,
       "history_start": "2026-10-27",
-      "latest_close": 1525.0,
-      "latest_date": "2026-12-11",
+      "latest_close": 1420.0,
+      "latest_date": "2026-12-14",
       "latest_is_expected": true,
       "market": "TW",
-      "prev_week_close": 1670.0,
-      "prev_week_date": "2026-12-04",
+      "prev_week_close": 1525.0,
+      "prev_week_date": "2026-12-11",
       "status": "ok",
-      "week_change_pct": -8.68
+      "week_change_pct": -6.89
     },
     "4989": {
       "drawdown_from_high_pct": -39.64,
@@ -125,11 +125,11 @@
       "history_start": "2026-10-27",
       "latest_close": 40.2,
       "latest_date": "2026-12-11",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 48.3,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -16.77
     },
     "6415": {
@@ -141,11 +141,11 @@
       "history_start": "2026-10-27",
       "latest_close": 297.0,
       "latest_date": "2026-12-11",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 337.0,
       "prev_week_date": "2026-12-04",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -11.87
     },
     "ARM": {
@@ -434,73 +434,45 @@
     "institutional": {
       "complete": true,
       "daily_100m": {
-        "2026-12-07": {
-          "dealer": -32.46,
-          "foreign": -107.07,
-          "total": -206.77,
-          "trust": -67.25
-        },
-        "2026-12-08": {
-          "dealer": 18.16,
-          "foreign": -249.46,
-          "total": -282.13,
-          "trust": -50.83
-        },
-        "2026-12-09": {
-          "dealer": -17.56,
-          "foreign": -357.31,
-          "total": -353.37,
-          "trust": 21.49
-        },
-        "2026-12-10": {
-          "dealer": -4.59,
-          "foreign": -82.98,
-          "total": -69.14,
-          "trust": 18.43
-        },
-        "2026-12-11": {
-          "dealer": -108.5,
-          "foreign": -501.88,
-          "total": -707.54,
-          "trust": -97.16
+        "2026-12-14": {
+          "dealer": 1.55,
+          "foreign": 249.07,
+          "total": 219.97,
+          "trust": -30.66
         }
       },
       "week_total_100m": {
-        "dealer": -144.95,
-        "foreign": -1298.7,
-        "total": -1618.95,
-        "trust": -175.32
+        "dealer": 1.55,
+        "foreign": 249.07,
+        "total": 219.97,
+        "trust": -30.66
       }
     },
     "note": "加權指數與成交金額來自證交所 FMTQIK；三大法人來自 BFI82U，單位億元（正＝買超）。",
     "taiex": {
-      "drawdown_from_high_pct": -26.11,
+      "drawdown_from_high_pct": -25.68,
       "high_3m": 49822.55,
       "high_3m_complete": true,
       "high_3m_date": "2026-10-06",
       "history_days": 63,
-      "history_start": "2026-09-09",
-      "latest_close": 36814.39,
-      "latest_date": "2026-12-11",
+      "history_start": "2026-09-10",
+      "latest_close": 37028.17,
+      "latest_date": "2026-12-14",
       "latest_is_expected": true,
-      "prev_week_close": 40963.46,
-      "prev_week_date": "2026-12-04",
+      "prev_week_close": 36814.39,
+      "prev_week_date": "2026-12-11",
       "status": "ok",
-      "week_change_pct": -10.13
+      "week_change_pct": 0.58
     },
     "trade_value": {
-      "avg_change_pct": -34.8,
-      "prev_week_avg_100m": 9553.0,
-      "prev_week_total_100m": 47765.0,
-      "this_week_avg_100m": 6228.3,
+      "avg_change_pct": 2.61,
+      "prev_week_avg_100m": 6228.3,
+      "prev_week_total_100m": 31141.3,
+      "this_week_avg_100m": 6390.8,
       "this_week_days": [
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11"
+        "2026-12-14"
       ],
-      "this_week_total_100m": 31141.3
+      "this_week_total_100m": 6390.8
     }
   }
 }
