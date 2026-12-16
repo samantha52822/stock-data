@@ -1,9 +1,9 @@
 {
-  "all_ok": true,
+  "all_ok": false,
   "errors": [],
-  "expected_tw_close_date": "2026-12-15",
+  "expected_tw_close_date": "2026-12-16",
   "expected_us_close_date": "2026-12-15",
-  "generated_at_taipei": "2026-12-16 06:43:43",
+  "generated_at_taipei": "2026-12-16 17:30:07",
   "items": {
     "0050": {
       "change": -2.05,
@@ -13,7 +13,7 @@
       "name": "元大台灣50",
       "prev_close": 87.05,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "00631L": {
       "change": -1.08,
@@ -23,7 +23,7 @@
       "name": "元大台灣50正2",
       "prev_close": 22.23,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "00981A": {
       "change": -0.68,
@@ -33,15 +33,15 @@
       "name": "主動統一台股增長",
       "prev_close": 19.98,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "1815": {
-      "change": -0.6,
-      "close": 98.5,
-      "data_date": "2026-12-15",
+      "change": -1.5,
+      "close": 97.0,
+      "data_date": "2026-12-16",
       "market": "TW",
       "name": "富喬",
-      "prev_close": 99.1,
+      "prev_close": 98.5,
       "source": "TPEx daily_close_quotes",
       "status": "ok"
     },
@@ -53,7 +53,7 @@
       "name": "台積電",
       "prev_close": 2050.0,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "2441": {
       "change": -4.1,
@@ -63,15 +63,15 @@
       "name": "超豐",
       "prev_close": 88.0,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "3081": {
-      "change": -55.0,
-      "close": 1365.0,
-      "data_date": "2026-12-15",
+      "change": 55.0,
+      "close": 1420.0,
+      "data_date": "2026-12-16",
       "market": "TW",
       "name": "聯亞",
-      "prev_close": 1420.0,
+      "prev_close": 1365.0,
       "source": "TPEx daily_close_quotes",
       "status": "ok"
     },
@@ -83,7 +83,7 @@
       "name": "榮科",
       "prev_close": 38.75,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "6415": {
       "change": -13.0,
@@ -93,7 +93,7 @@
       "name": "矽力*-KY",
       "prev_close": 299.5,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "ARM": {
       "change": 4.54,
@@ -283,6 +283,14 @@
       "status": "ok"
     }
   },
-  "not_ok_symbols": [],
+  "not_ok_symbols": [
+    "0050",
+    "00631L",
+    "00981A",
+    "2330",
+    "2441",
+    "4989",
+    "6415"
+  ],
   "note": "status=ok 才可當收盤價使用；其他狀態一律視為缺漏。未判斷國定假日，休市日會顯示 stale。"
 }
