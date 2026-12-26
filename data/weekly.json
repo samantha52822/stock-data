@@ -1,8 +1,8 @@
 {
   "errors": [],
-  "expected_tw_close_date": "2026-12-24",
-  "expected_us_close_date": "2026-12-24",
-  "generated_at_taipei": "2026-12-25 10:58:41",
+  "expected_tw_close_date": "2026-12-25",
+  "expected_us_close_date": "2026-12-25",
+  "generated_at_taipei": "2026-12-26 09:43:39",
   "items": {
     "0050": {
       "drawdown_from_high_pct": -17.86,
@@ -13,11 +13,11 @@
       "history_start": "2026-10-27",
       "latest_close": 89.25,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 90.0,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.83
     },
     "00631L": {
@@ -29,11 +29,11 @@
       "history_start": "2026-10-27",
       "latest_close": 23.46,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 23.79,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -1.39
     },
     "00981A": {
@@ -45,11 +45,11 @@
       "history_start": "2026-10-27",
       "latest_close": 19.5,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 20.75,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -6.02
     },
     "1815": {
@@ -61,11 +61,11 @@
       "history_start": "2026-10-27",
       "latest_close": 86.9,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 100.0,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -13.1
     },
     "2330": {
@@ -77,11 +77,11 @@
       "history_start": "2026-10-27",
       "latest_close": 2120.0,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 2125.0,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.24
     },
     "2441": {
@@ -93,11 +93,11 @@
       "history_start": "2026-10-27",
       "latest_close": 89.2,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 90.0,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.89
     },
     "3081": {
@@ -109,11 +109,11 @@
       "history_start": "2026-10-27",
       "latest_close": 1285.0,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 1495.0,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -14.05
     },
     "4989": {
@@ -125,11 +125,11 @@
       "history_start": "2026-10-27",
       "latest_close": 34.2,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 37.75,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -9.4
     },
     "6415": {
@@ -141,11 +141,11 @@
       "history_start": "2026-10-27",
       "latest_close": 320.5,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "TW",
       "prev_week_close": 330.5,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -3.03
     },
     "ARM": {
@@ -157,11 +157,11 @@
       "history_start": "2026-10-27",
       "latest_close": 184.79,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 195.25,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -5.36
     },
     "GLD": {
@@ -174,11 +174,11 @@
       "history_start": "2026-11-18",
       "latest_close": 332.44,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 333.99,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.46
     },
     "MRVL": {
@@ -190,11 +190,11 @@
       "history_start": "2026-10-27",
       "latest_close": 160.61,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 175.2,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -8.33
     },
     "MU": {
@@ -206,11 +206,11 @@
       "history_start": "2026-10-27",
       "latest_close": 760.19,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 806.37,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -5.73
     },
     "NOK": {
@@ -222,11 +222,11 @@
       "history_start": "2026-10-27",
       "latest_close": 8.28,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 8.35,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.84
     },
     "NVDA": {
@@ -238,11 +238,11 @@
       "history_start": "2026-10-27",
       "latest_close": 141.83,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 141.22,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 0.43
     },
     "QQQ": {
@@ -254,11 +254,11 @@
       "history_start": "2026-10-27",
       "latest_close": 680.84,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 677.9,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 0.43
     },
     "SMH": {
@@ -271,11 +271,11 @@
       "history_start": "2026-11-18",
       "latest_close": 448.65,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 470.61,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -4.67
     },
     "SPCX": {
@@ -287,11 +287,11 @@
       "history_start": "2026-10-27",
       "latest_close": 155.15,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 154.0,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 0.75
     },
     "SPY": {
@@ -303,11 +303,11 @@
       "history_start": "2026-10-27",
       "latest_close": 740.23,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 727.39,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 1.77
     },
     "TLT": {
@@ -320,11 +320,11 @@
       "history_start": "2026-11-18",
       "latest_close": 79.67,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 80.34,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.83
     },
     "TSM": {
@@ -336,11 +336,11 @@
       "history_start": "2026-10-27",
       "latest_close": 348.11,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 355.06,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -1.96
     },
     "XLE": {
@@ -353,11 +353,11 @@
       "history_start": "2026-11-18",
       "latest_close": 62.08,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 60.05,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 3.38
     },
     "XLF": {
@@ -370,11 +370,11 @@
       "history_start": "2026-11-18",
       "latest_close": 56.1,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 54.91,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 2.17
     },
     "XLK": {
@@ -387,11 +387,11 @@
       "history_start": "2026-11-18",
       "latest_close": 167.56,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 168.27,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.42
     },
     "XLP": {
@@ -404,11 +404,11 @@
       "history_start": "2026-11-18",
       "latest_close": 89.01,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 89.14,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -0.15
     },
     "XLU": {
@@ -421,11 +421,11 @@
       "history_start": "2026-11-18",
       "latest_close": 43.69,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "market": "US",
       "prev_week_close": 42.97,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": 1.68
     }
   },
@@ -476,10 +476,10 @@
       "history_start": "2026-09-22",
       "latest_close": 38040.02,
       "latest_date": "2026-12-24",
-      "latest_is_expected": true,
+      "latest_is_expected": false,
       "prev_week_close": 38437.38,
       "prev_week_date": "2026-12-18",
-      "status": "ok",
+      "status": "incomplete",
       "week_change_pct": -1.03
     },
     "trade_value": {

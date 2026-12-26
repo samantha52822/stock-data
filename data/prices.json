@@ -1,9 +1,9 @@
 {
-  "all_ok": true,
+  "all_ok": false,
   "errors": [],
-  "expected_tw_close_date": "2026-12-24",
-  "expected_us_close_date": "2026-12-24",
-  "generated_at_taipei": "2026-12-25 10:58:41",
+  "expected_tw_close_date": "2026-12-25",
+  "expected_us_close_date": "2026-12-25",
+  "generated_at_taipei": "2026-12-26 09:43:39",
   "items": {
     "0050": {
       "change": 2.2,
@@ -13,7 +13,7 @@
       "name": "元大台灣50",
       "prev_close": 87.05,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "00631L": {
       "change": 1.16,
@@ -23,7 +23,7 @@
       "name": "元大台灣50正2",
       "prev_close": 22.3,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "00981A": {
       "change": 0.85,
@@ -33,7 +33,7 @@
       "name": "主動統一台股增長",
       "prev_close": 18.65,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "1815": {
       "change": -1.7,
@@ -43,7 +43,7 @@
       "name": "富喬",
       "prev_close": 88.6,
       "source": "TPEx daily_close_quotes",
-      "status": "ok"
+      "status": "stale"
     },
     "2330": {
       "change": 55.0,
@@ -53,7 +53,7 @@
       "name": "台積電",
       "prev_close": 2065.0,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "2441": {
       "change": 0.7,
@@ -63,7 +63,7 @@
       "name": "超豐",
       "prev_close": 88.5,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "3081": {
       "change": -60.0,
@@ -73,7 +73,7 @@
       "name": "聯亞",
       "prev_close": 1345.0,
       "source": "TPEx daily_close_quotes",
-      "status": "ok"
+      "status": "stale"
     },
     "4989": {
       "change": 0.1,
@@ -83,7 +83,7 @@
       "name": "榮科",
       "prev_close": 34.1,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "6415": {
       "change": -2.0,
@@ -93,7 +93,7 @@
       "name": "矽力*-KY",
       "prev_close": 322.5,
       "source": "TWSE OpenAPI STOCK_DAY_ALL",
-      "status": "ok"
+      "status": "stale"
     },
     "ARM": {
       "change": -2.81,
@@ -104,7 +104,7 @@
       "prev_close": 187.6,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "GLD": {
       "change": 1.13,
@@ -115,7 +115,7 @@
       "prev_close": 331.31,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "MRVL": {
       "change": -3.97,
@@ -126,7 +126,7 @@
       "prev_close": 164.58,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "MU": {
       "change": -10.84,
@@ -137,7 +137,7 @@
       "prev_close": 771.03,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "NOK": {
       "change": -0.01,
@@ -148,7 +148,7 @@
       "prev_close": 8.29,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "NVDA": {
       "change": 1.02,
@@ -159,7 +159,7 @@
       "prev_close": 140.81,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "QQQ": {
       "change": 3.58,
@@ -170,7 +170,7 @@
       "prev_close": 677.26,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "SMH": {
       "change": -3.03,
@@ -181,7 +181,7 @@
       "prev_close": 451.68,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "SPCX": {
       "change": 0.24,
@@ -192,7 +192,7 @@
       "prev_close": 154.91,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "SPY": {
       "change": 5.79,
@@ -203,7 +203,7 @@
       "prev_close": 734.44,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "TLT": {
       "change": -0.22,
@@ -214,7 +214,7 @@
       "prev_close": 79.89,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "TSM": {
       "change": -1.74,
@@ -225,7 +225,7 @@
       "prev_close": 349.85,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "XLE": {
       "change": 0.54,
@@ -236,7 +236,7 @@
       "prev_close": 61.54,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "XLF": {
       "change": 0.58,
@@ -247,7 +247,7 @@
       "prev_close": 55.52,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "XLK": {
       "change": 0.75,
@@ -258,7 +258,7 @@
       "prev_close": 166.81,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "XLP": {
       "change": 0.64,
@@ -269,7 +269,7 @@
       "prev_close": 88.37,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     },
     "XLU": {
       "change": 0.34,
@@ -280,9 +280,36 @@
       "prev_close": 43.35,
       "quote_time_ny": "2026-12-24 16:00:00",
       "source": "Finnhub quote",
-      "status": "ok"
+      "status": "stale"
     }
   },
-  "not_ok_symbols": [],
+  "not_ok_symbols": [
+    "0050",
+    "00631L",
+    "00981A",
+    "1815",
+    "2330",
+    "2441",
+    "3081",
+    "4989",
+    "6415",
+    "ARM",
+    "GLD",
+    "MRVL",
+    "MU",
+    "NOK",
+    "NVDA",
+    "QQQ",
+    "SMH",
+    "SPCX",
+    "SPY",
+    "TLT",
+    "TSM",
+    "XLE",
+    "XLF",
+    "XLK",
+    "XLP",
+    "XLU"
+  ],
   "note": "status=ok 才可當收盤價使用；其他狀態一律視為缺漏。未判斷國定假日，休市日會顯示 stale。"
 }
